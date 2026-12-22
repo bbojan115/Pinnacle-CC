@@ -48,6 +48,7 @@ collections:
               - { label: "Heading, Line 1", name: "heading_line1", widget: "string" }
               - { label: "Heading, Line 2 (highlighted)", name: "heading_line2", widget: "string" }
               - { label: "Description Paragraph", name: "description", widget: "text" }
+              - { label: "Closing Sentence (bold)", name: "closing_sentence", widget: "string" }
               - { label: "Button Text", name: "cta_text", widget: "string" }
               - { label: "Note Below Buttons", name: "quote_note", widget: "string" }
 
