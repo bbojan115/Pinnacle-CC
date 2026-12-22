@@ -43,11 +43,7 @@
   "services_section": {
     "eyebrow": "What We Do",
     "heading": "Specialised Commercial Cleaning, Done Right",
-    "description": "We provide the cleaning expertise so you can focus on what matters most — running your business. As your trusted cleaning partner, we're committed to maintaining a clean, hygienic and professionally presented environment for your staff, clients and visitors.",
-    "cta_title_line1": "Not seeing",
-    "cta_title_line2": "your industry?",
-    "cta_description": "While we specialise in healthcare, childcare and commercial offices, we're happy to discuss other commercial cleaning requirements. Get in touch to see how we can help.",
-    "cta_link_text": "Request a Quote"
+    "description": "We provide the cleaning expertise so you can focus on what matters most — running your business. As your trusted cleaning partner, we're committed to maintaining a clean, hygienic and professionally presented environment for your staff, clients and visitors."
   },
   "services": [
     {
@@ -57,12 +53,12 @@
     },
     {
       "image": "assets/gallery/childcare-05.jpg",
-      "title": "Childcare Centre Cleaning",
+      "title": "Childcare",
       "description": "Safe, thorough cleaning for early learning environments, because nothing matters more than a child's wellbeing."
     },
     {
       "image": "assets/gallery/office-05.jpg",
-      "title": "Office Spaces",
+      "title": "Commercial Offices",
       "description": "Reliable, scheduled cleaning that keeps busy workplaces professional, welcoming and productive."
     }
   ],

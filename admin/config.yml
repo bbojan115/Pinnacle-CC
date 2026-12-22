@@ -65,14 +65,12 @@ collections:
               - { label: "Badge Text", name: "eyebrow", widget: "string" }
               - { label: "Heading", name: "heading", widget: "string" }
               - { label: "Description", name: "description", widget: "text" }
-              - { label: "\"Not seeing your industry\" card, line 1", name: "cta_title_line1", widget: "string" }
-              - { label: "\"Not seeing your industry\" card, line 2", name: "cta_title_line2", widget: "string" }
-              - { label: "\"Not seeing your industry\" card, description", name: "cta_description", widget: "text" }
-              - { label: "\"Not seeing your industry\" card, link text", name: "cta_link_text", widget: "string" }
 
           - label: "Services (Specialties)"
             name: "services"
             widget: "list"
+            min: 3
+            max: 3
             fields:
               - { label: "Photo", name: "image", widget: "image" }
               - { label: "Title", name: "title", widget: "string" }
