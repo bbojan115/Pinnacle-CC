@@ -47,7 +47,7 @@
   },
   "services": [
     {
-      "image": "assets/gallery/medical-03.jpg",
+      "image": "assets/gallery/healthcare-dental.webp",
       "title": "Healthcare",
       "description": "Hygiene-first cleaning for medical and dental practices, built around infection control and patient-ready presentation."
     },
@@ -170,8 +170,8 @@
   ],
   "gallery": [
     {
-      "image": "assets/gallery/medical-06.jpg",
-      "alt": "Medical centre cleaning in progress",
+      "image": "assets/gallery/healthcare-waiting.webp",
+      "alt": "Clinic waiting area with blue seating and a light floor",
       "category": "medical",
       "tag": "Healthcare",
       "featured": true
@@ -191,8 +191,8 @@
       "featured": true
     },
     {
-      "image": "assets/gallery/medical-02.jpg",
-      "alt": "Dental surgery cleaning",
+      "image": "assets/gallery/healthcare-dental.webp",
+      "alt": "Navy dental chair and equipment in a dental treatment room",
       "category": "medical",
       "tag": "Healthcare",
       "featured": false
@@ -212,8 +212,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/medical-03.jpg",
-      "alt": "Medical exam room cleaned by Pinnacle",
+      "image": "assets/gallery/healthcare-physio.webp",
+      "alt": "Physiotherapy treatment room with a black examination table",
       "category": "medical",
       "tag": "Healthcare",
       "featured": false
@@ -226,8 +226,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/medical-04.jpg",
-      "alt": "Medical centre treatment room cleaned by Pinnacle",
+      "image": "assets/gallery/healthcare-corridor.webp",
+      "alt": "Carpeted clinic corridor with glass consulting room doors",
       "category": "medical",
       "tag": "Healthcare",
       "featured": false
@@ -240,8 +240,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/medical-05.jpg",
-      "alt": "Paediatric dental room cleaned by Pinnacle",
+      "image": "assets/gallery/healthcare-exercise.webp",
+      "alt": "Exercise facility with stationary bikes and a blue training track",
       "category": "medical",
       "tag": "Healthcare",
       "featured": false
@@ -265,6 +265,13 @@
       "alt": "Office reception area cleaned by Pinnacle",
       "category": "office",
       "tag": "Commercial Offices",
+      "featured": false
+    },
+    {
+      "image": "assets/gallery/healthcare-basin.webp",
+      "alt": "Handwashing basin with a chrome tap and mirror",
+      "category": "medical",
+      "tag": "Healthcare",
       "featured": false
     }
   ],
