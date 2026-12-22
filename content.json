@@ -177,8 +177,8 @@
       "featured": true
     },
     {
-      "image": "assets/gallery/childcare-deck.webp",
-      "alt": "Covered timber play deck with climbing equipment and a children’s table",
+      "image": "assets/gallery/childcare-playroom.webp",
+      "alt": "Childcare playroom with timber flooring, a wooden climbing frame and an alphabet rug",
       "category": "childcare",
       "tag": "Childcare",
       "featured": true
@@ -198,8 +198,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/childcare-playroom.webp",
-      "alt": "Childcare playroom with timber flooring, a wooden climbing frame and an alphabet rug",
+      "image": "assets/gallery/childcare-deck.webp",
+      "alt": "Covered timber play deck with climbing equipment and a children’s table",
       "category": "childcare",
       "tag": "Childcare",
       "featured": false
