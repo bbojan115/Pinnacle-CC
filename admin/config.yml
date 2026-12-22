@@ -176,6 +176,7 @@ collections:
                   - { label: "Healthcare", value: "medical" }
                   - { label: "Childcare", value: "childcare" }
                   - { label: "Commercial Offices", value: "office" }
+                  - { label: "Display Homes", value: "display" }
               - { label: "Label Shown on Photo", name: "tag", widget: "string" }
               - { label: "Show in 'All Work' highlights?", name: "featured", widget: "boolean", default: false }
 

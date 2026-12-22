@@ -295,6 +295,27 @@
       "category": "office",
       "tag": "Commercial Offices",
       "featured": false
+    },
+    {
+      "image": "assets/gallery/display-living.webp",
+      "alt": "Display home living room with cream sofas and a marble fireplace",
+      "category": "display",
+      "tag": "Display Homes",
+      "featured": true
+    },
+    {
+      "image": "assets/gallery/display-balcony.webp",
+      "alt": "Sunlit display home opening onto a balcony overlooking the water",
+      "category": "display",
+      "tag": "Display Homes",
+      "featured": false
+    },
+    {
+      "image": "assets/gallery/display-windows.webp",
+      "alt": "High windows above the display home entry",
+      "category": "display",
+      "tag": "Display Homes",
+      "featured": false
     }
   ],
   "contact_section": {

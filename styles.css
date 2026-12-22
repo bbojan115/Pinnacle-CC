@@ -326,6 +326,11 @@
     border-color: transparent;
     color: #fff;
 }
+@media (min-width: 1024px) {
+    #gallery-filters:has([data-filter="all"].is-active) + #gallery-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
 .gallery-item {
     position: relative;
     border-radius: 1rem;
