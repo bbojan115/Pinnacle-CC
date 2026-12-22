@@ -57,7 +57,7 @@
       "description": "Safe, thorough cleaning for early learning environments, because nothing matters more than a child's wellbeing."
     },
     {
-      "image": "assets/gallery/office-05.jpg",
+      "image": "assets/gallery/office-workstations.webp",
       "title": "Commercial Offices",
       "description": "Reliable, scheduled cleaning that keeps busy workplaces professional, welcoming and productive."
     }
@@ -184,8 +184,8 @@
       "featured": true
     },
     {
-      "image": "assets/gallery/office-05.jpg",
-      "alt": "Office space cleaned by Pinnacle",
+      "image": "assets/gallery/office-lounge.webp",
+      "alt": "Office lounge with curved seating and a circular blue carpet",
       "category": "office",
       "tag": "Commercial Offices",
       "featured": true
@@ -205,8 +205,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/office-02.jpg",
-      "alt": "Corporate office corridor cleaned by Pinnacle",
+      "image": "assets/gallery/office-workstations.webp",
+      "alt": "Open-plan office with shared timber desks and dual monitors",
       "category": "office",
       "tag": "Commercial Offices",
       "featured": false
@@ -254,15 +254,15 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/office-01.jpg",
-      "alt": "Corporate meeting room cleaned by Pinnacle",
+      "image": "assets/gallery/office-boardroom.webp",
+      "alt": "Boardroom with a timber table and grey upholstered chairs",
       "category": "office",
       "tag": "Commercial Offices",
       "featured": false
     },
     {
-      "image": "assets/gallery/office-04.jpg",
-      "alt": "Office reception area cleaned by Pinnacle",
+      "image": "assets/gallery/office-foyer.webp",
+      "alt": "Tiled office foyer with glass partitions and a staircase",
       "category": "office",
       "tag": "Commercial Offices",
       "featured": false
@@ -272,6 +272,20 @@
       "alt": "Handwashing basin with a chrome tap and mirror",
       "category": "medical",
       "tag": "Healthcare",
+      "featured": false
+    },
+    {
+      "image": "assets/gallery/office-quiet-rooms.webp",
+      "alt": "Carpeted quiet rooms with frosted glass panels",
+      "category": "office",
+      "tag": "Commercial Offices",
+      "featured": false
+    },
+    {
+      "image": "assets/gallery/office-skyline.webp",
+      "alt": "Office breakout area overlooking the Sydney skyline",
+      "category": "office",
+      "tag": "Commercial Offices",
       "featured": false
     }
   ],
