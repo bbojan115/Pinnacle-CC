@@ -173,7 +173,10 @@ collections:
               - label: "Category"
                 name: "category"
                 widget: "select"
-                options: ["medical", "childcare", "display", "office", "automotive"]
+                options:
+                  - { label: "Healthcare", value: "medical" }
+                  - { label: "Childcare", value: "childcare" }
+                  - { label: "Commercial Offices", value: "office" }
               - { label: "Label Shown on Photo", name: "tag", widget: "string" }
               - { label: "Show in 'All Work' highlights?", name: "featured", widget: "boolean", default: false }
 

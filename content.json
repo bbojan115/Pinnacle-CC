@@ -174,143 +174,101 @@
   ],
   "gallery": [
     {
-      "image": "assets/gallery/automotive-01.jpg",
-      "alt": "Automotive dealership showroom cleaned by Pinnacle",
-      "category": "automotive",
-      "tag": "Dealership",
-      "featured": true
-    },
-    {
       "image": "assets/gallery/medical-06.jpg",
       "alt": "Medical centre cleaning in progress",
       "category": "medical",
-      "tag": "Medical Centre",
+      "tag": "Healthcare",
       "featured": true
     },
     {
       "image": "assets/gallery/childcare-05.jpg",
       "alt": "Childcare centre classroom cleaned by Pinnacle",
       "category": "childcare",
-      "tag": "Childcare Centre",
-      "featured": true
-    },
-    {
-      "image": "assets/gallery/display-01.jpg",
-      "alt": "Display home living area cleaned by Pinnacle",
-      "category": "display",
-      "tag": "Display Home",
+      "tag": "Childcare",
       "featured": true
     },
     {
       "image": "assets/gallery/office-05.jpg",
       "alt": "Office space cleaned by Pinnacle",
       "category": "office",
-      "tag": "Office Space",
+      "tag": "Commercial Offices",
       "featured": true
     },
     {
       "image": "assets/gallery/medical-02.jpg",
       "alt": "Dental surgery cleaning",
       "category": "medical",
-      "tag": "Medical Centre",
+      "tag": "Healthcare",
       "featured": false
     },
     {
       "image": "assets/gallery/childcare-02.jpg",
       "alt": "Childcare centre reading corner cleaned by Pinnacle",
       "category": "childcare",
-      "tag": "Childcare Centre",
-      "featured": false
-    },
-    {
-      "image": "assets/gallery/display-02.jpg",
-      "alt": "Display home hallway cleaned by Pinnacle",
-      "category": "display",
-      "tag": "Display Home",
+      "tag": "Childcare",
       "featured": false
     },
     {
       "image": "assets/gallery/office-02.jpg",
       "alt": "Corporate office corridor cleaned by Pinnacle",
       "category": "office",
-      "tag": "Office Space",
+      "tag": "Commercial Offices",
       "featured": false
     },
     {
       "image": "assets/gallery/medical-03.jpg",
       "alt": "Medical exam room cleaned by Pinnacle",
       "category": "medical",
-      "tag": "Medical Centre",
+      "tag": "Healthcare",
       "featured": false
     },
     {
       "image": "assets/gallery/childcare-03.jpg",
       "alt": "Childcare centre play area cleaned by Pinnacle",
       "category": "childcare",
-      "tag": "Childcare Centre",
-      "featured": false
-    },
-    {
-      "image": "assets/gallery/display-03.jpg",
-      "alt": "Display home ensuite cleaned by Pinnacle",
-      "category": "display",
-      "tag": "Display Home",
+      "tag": "Childcare",
       "featured": false
     },
     {
       "image": "assets/gallery/medical-04.jpg",
       "alt": "Medical centre treatment room cleaned by Pinnacle",
       "category": "medical",
-      "tag": "Medical Centre",
+      "tag": "Healthcare",
       "featured": false
     },
     {
       "image": "assets/gallery/childcare-04.jpg",
       "alt": "Childcare centre activity room cleaned by Pinnacle",
       "category": "childcare",
-      "tag": "Childcare Centre",
-      "featured": false
-    },
-    {
-      "image": "assets/gallery/display-04.jpg",
-      "alt": "Display home pool terrace cleaned by Pinnacle",
-      "category": "display",
-      "tag": "Display Home",
+      "tag": "Childcare",
       "featured": false
     },
     {
       "image": "assets/gallery/medical-05.jpg",
       "alt": "Paediatric dental room cleaned by Pinnacle",
       "category": "medical",
-      "tag": "Medical Centre",
+      "tag": "Healthcare",
       "featured": false
     },
     {
       "image": "assets/gallery/childcare-01.jpg",
       "alt": "Childcare centre toy area cleaned by Pinnacle",
       "category": "childcare",
-      "tag": "Childcare Centre",
+      "tag": "Childcare",
       "featured": false
     },
     {
       "image": "assets/gallery/office-01.jpg",
       "alt": "Corporate meeting room cleaned by Pinnacle",
       "category": "office",
-      "tag": "Office Space",
+      "tag": "Commercial Offices",
       "featured": false
     },
     {
       "image": "assets/gallery/office-04.jpg",
       "alt": "Office reception area cleaned by Pinnacle",
       "category": "office",
-      "tag": "Office Space",
-      "featured": false
-    },
-    {
-      "image": "assets/gallery/office-03.jpg",
-      "alt": "Commercial fitness facility cleaned by Pinnacle",
-      "category": "office",
-      "tag": "Office & Facility",
+      "tag": "Commercial Offices",
       "featured": false
     }
   ],
