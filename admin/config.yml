@@ -93,6 +93,18 @@ collections:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "Description", name: "description", widget: "text" }
 
+          - label: "Community & Charitable Giving"
+            name: "community"
+            widget: "object"
+            fields:
+              - { label: "Badge Text", name: "eyebrow", widget: "string" }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Percentage (include % sign)", name: "percentage", widget: "string" }
+              - { label: "Pledge below percentage", name: "pledge", widget: "text" }
+              - { label: "Introduction", name: "intro", widget: "text" }
+              - { label: "Partnership", name: "partnership", widget: "text" }
+              - { label: "Partner link text", name: "link_text", widget: "string" }
+
           - label: "How It Works Section Heading"
             name: "process_section"
             widget: "object"

@@ -89,6 +89,15 @@
       "description": "You focus on running your business. We'll take care of the cleaning.\n"
     }
   ],
+  "community": {
+    "eyebrow": "Our Community",
+    "heading": "Giving back with purpose.",
+    "percentage": "10%",
+    "pledge": "of our annual profits pledged to local charities",
+    "intro": "As a family business, we’re grateful to the Sydney community that supports us. Giving back is one way we say thank you.",
+    "partnership": "Through our partnership with Ebenezer Mission, we support the Eben Inclusive Community Orchestra and Choir, where people with and without disability rehearse, perform and share their love of music.",
+    "link_text": "Meet the orchestra and choir"
+  },
   "process_section": {
     "eyebrow": "How It Works",
     "heading": "Your Quote in 3 Simple Steps",
