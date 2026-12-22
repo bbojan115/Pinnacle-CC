@@ -52,7 +52,7 @@
       "description": "Hygiene-first cleaning for medical and dental practices, built around infection control and patient-ready presentation."
     },
     {
-      "image": "assets/gallery/childcare-05.jpg",
+      "image": "assets/gallery/childcare-playroom.webp",
       "title": "Childcare",
       "description": "Safe, thorough cleaning for early learning environments, because nothing matters more than a child's wellbeing."
     },
@@ -177,8 +177,8 @@
       "featured": true
     },
     {
-      "image": "assets/gallery/childcare-05.jpg",
-      "alt": "Childcare centre classroom cleaned by Pinnacle",
+      "image": "assets/gallery/childcare-deck.webp",
+      "alt": "Covered timber play deck with climbing equipment and a children’s table",
       "category": "childcare",
       "tag": "Childcare",
       "featured": true
@@ -198,8 +198,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/childcare-02.jpg",
-      "alt": "Childcare centre reading corner cleaned by Pinnacle",
+      "image": "assets/gallery/childcare-playroom.webp",
+      "alt": "Childcare playroom with timber flooring, a wooden climbing frame and an alphabet rug",
       "category": "childcare",
       "tag": "Childcare",
       "featured": false
@@ -219,8 +219,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/childcare-03.jpg",
-      "alt": "Childcare centre play area cleaned by Pinnacle",
+      "image": "assets/gallery/childcare-tables.webp",
+      "alt": "Low activity tables beside a round rug on the timber deck",
       "category": "childcare",
       "tag": "Childcare",
       "featured": false
@@ -233,8 +233,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/childcare-04.jpg",
-      "alt": "Childcare centre activity room cleaned by Pinnacle",
+      "image": "assets/gallery/childcare-toys.webp",
+      "alt": "Ride-on toys and chairs stacked on tables in the outdoor play area",
       "category": "childcare",
       "tag": "Childcare",
       "featured": false
@@ -247,8 +247,8 @@
       "featured": false
     },
     {
-      "image": "assets/gallery/childcare-01.jpg",
-      "alt": "Childcare centre toy area cleaned by Pinnacle",
+      "image": "assets/gallery/childcare-washroom.webp",
+      "alt": "Child-sized toilets and tiled washroom floor",
       "category": "childcare",
       "tag": "Childcare",
       "featured": false
