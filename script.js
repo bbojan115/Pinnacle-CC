@@ -1,3 +1,32 @@
+/* Google Ads measurement for Pinnacle's production website only. */
+function setupQuoteMeasurement() {
+    if (!/^(www\.)?pinnaclecc\.com\.au$/i.test(location.hostname)) return;
+    var tagId = "AW-17664003661";
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", tagId, {
+        allow_ad_personalization_signals: false,
+        allow_enhanced_conversions: false,
+        send_page_view: false
+    });
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + tagId;
+    document.head.appendChild(script);
+    return function () {
+        // Never pass the contact details or contents of the form.
+        gtag("event", "conversion", { send_to: tagId + "/hHsqCJSe7NIdEM2c7eZB" });
+    };
+}
+
+var recordQuote;
+try {
+    recordQuote = setupQuoteMeasurement();
+} catch (err) {
+    // A blocked tag must never prevent a quote request.
+}
+
 document.addEventListener("DOMContentLoaded", function () {
     loadContent().finally(initPage);
 });
@@ -205,6 +234,7 @@ function initPage() {
     if (form) {
         form.addEventListener("submit", function (e) {
             e.preventDefault();
+            if (submitBtn.disabled) return;
             if (!form.checkValidity()) {
                 form.reportValidity();
                 return;
@@ -226,6 +256,9 @@ function initPage() {
                     .then(function (response) {
                         if (response.ok) {
                             showSuccess();
+                            if (recordQuote) {
+                                try { recordQuote(); } catch (err) { /* Measurement is optional. */ }
+                            }
                         } else {
                             submitBtn.disabled = false;
                             submitBtn.style.opacity = "1";
