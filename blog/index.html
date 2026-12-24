@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cleaning Insights &amp; Advice | Pinnacle Commercial Cleaning</title>
+    <meta name="description" content="Practical advice for Sydney practice managers, childcare directors and office managers on choosing a cleaner, planning visits and checking quality.">
+    <link rel="icon" href="/assets/logo-icon.jpg">
+    <link rel="canonical" href="https://www.pinnaclecc.com.au/blog/">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+        * { box-sizing:border-box }
+        body { margin:0; font:16px/1.6 Inter,sans-serif; color:#0f172a; }
+        .bar { display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:auto; padding:18px 5%; gap:12px }
+        .bar a { text-decoration:none; font-weight:600; font-size:14px; color:#0369a1 }
+        .bar .brand { display:flex; align-items:center; gap:10px; font:700 18px/1.25 "Plus Jakarta Sans",sans-serif; color:#0f172a; }
+        .brand small { display:block; color:#0369a1; font-size:11px }
+        .intro { text-align:center; padding:clamp(36px,6vw,76px) 20px; background:linear-gradient(160deg,#f0f9ff,#f8fafc) }
+        .intro h1 { font:800 clamp(2rem,4vw,3rem)/1.18 "Plus Jakarta Sans",sans-serif; letter-spacing:-.035em; margin:0 }
+        .intro p { max-width:580px; margin:16px auto 0; color:#475569 }
+        #soro-blog { margin:36px auto 56px; padding:0 16px; max-width:900px }
+        main:has(#soro-blog article) .intro { display:none }
+        .end { background:#0f172a; color:white; text-align:center; padding:40px 16px }
+        .end a { text-decoration:none; margin:8px }
+        .end .phone { display:inline-block; font-weight:600; color:white }
+        /* Exclude the withdrawn post even when Soro serves a cached list. */
+        #soro-blog .soro-blog-card[data-slug="open-home-cleaning-services-sydney-buyers-notice"] { display:none !important; }
+        @media(max-width:600px) {
+            #soro-blog .soro-blog-card { flex-direction:column; align-items:stretch; padding:16px; gap:14px; }
+            #soro-blog .soro-blog-card-image { width:100%; height:auto; aspect-ratio: 16/9; object-fit:cover; }
+        }
+    </style>
+</head>
+<body>
+    <header class="bar">
+        <a class="brand" href="/"><img src="/assets/logo-icon.jpg" width="42" height="42" alt=""><span>Pinnacle<small>Commercial Cleaning</small></span></a>
+        <a href="/">← Home</a>
+    </header>
+    <main>
+        <div class="intro">
+            <h1>Cleaning Insights &amp; Advice</h1>
+            <p>Practical tips for managing cleaning in Sydney healthcare practices, childcare centres and commercial offices.</p>
+        </div>
+        <div id="soro-blog"></div>
+        <script src="https://app.trysoro.com/api/embed/3010ecb9-2095-4346-b985-340c1a228ea6" defer></script>
+    </main>
+    <footer class="end">
+        <a class="btn-primary" href="/#contact">Book a Free Site Inspection</a>
+        <a class="phone" href="tel:1800997157">1800 997 157</a>
+    </footer>
+</body>
+</html>
