@@ -78,7 +78,15 @@
     <style>
         html { scroll-behavior: smooth; }
         #soro-blog { scroll-margin-top: 96px; }
-        #soro-blog:has(.soro-blog-empty):not(:has(article, a)) { display: none; }
+        /* Exclude the withdrawn post even when Soro serves a cached list. */
+        #soro-blog .soro-blog-card[data-slug="open-home-cleaning-services-sydney-buyers-notice"] { display:none !important; }
+        @media(max-width:600px) {
+            #soro-blog .soro-blog-card { flex-direction:column; align-items:stretch; padding:16px; gap:14px; }
+            #soro-blog .soro-blog-card-image { width:100%; height:auto; aspect-ratio: 16/9; object-fit:cover; }
+        }
+        #latest-insights:has(.soro-blog-empty):not(:has(article, a.soro-blog-card)) { display:none; }
+        #soro-blog .soro-blog-list > :nth-child(n+4 of .soro-blog-card:not([data-slug="open-home-cleaning-services-sydney-buyers-notice"])) { display:none !important; }
+        #latest-insights:has(article) .insights-title { display:none; }
         body {
             margin: 0;
             font-family: "Inter", sans-serif;
@@ -573,10 +581,17 @@
         </div>
     </section>
 
-    <!-- Soro displays published articles here. -->
-    <section aria-label="Commercial cleaning articles" class="max-w-7xl mx-auto">
+    <!-- Keep the full Soro list on the archive page. -->
+    <section id="latest-insights" aria-label="Commercial cleaning articles" class="py-16 md:py-20 px-5 sm:px-8 max-w-7xl mx-auto">
+        <div class="insights-title text-center mb-10">
+            <span class="eyebrow justify-center">Latest articles</span>
+            <h2 class="section-title">Cleaning Insights &amp; Advice</h2>
+        </div>
         <div id="soro-blog"></div>
         <script src="https://app.trysoro.com/api/embed/3010ecb9-2095-4346-b985-340c1a228ea6" defer></script>
+        <div class="text-center mt-10">
+            <a href="/blog/" class="btn-primary">View All Articles <span aria-hidden="true">→</span></a>
+        </div>
     </section>
 
     <!-- ============ CONTACT / CTA ============ -->
