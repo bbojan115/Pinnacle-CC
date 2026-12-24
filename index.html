@@ -77,6 +77,8 @@
     <!-- Critical CSS -->
     <style>
         html { scroll-behavior: smooth; }
+        #soro-blog { scroll-margin-top: 96px; }
+        #soro-blog:has(.soro-blog-empty):not(:has(article, a)) { display: none; }
         body {
             margin: 0;
             font-family: "Inter", sans-serif;
